@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Oswald", sans-serif;
+  box-sizing: border-box;
+}
+
+.main-head {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.sub-head {
+  font-family: "Oswald", sans-serif;
+}
+
+/* NAVBAR */
+nav {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 30px;
+  flex-wrap: wrap;
+}
+
+nav>img {
+  height: 120px;
+}
+
+nav h1 {
+  color: white;
+  font-size: 70px;
+  flex: 1;
+  text-align: center;
+  margin-left: 250px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin-right: 50px;
+  margin-top: 60px;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO SECTION */
+.home-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-image img {
+  width: 100%;
+  display: block;
+}
+
+.home-image h1 {
+  position: absolute;
+  z-index: 1;
+  background-color: white;
+  top: 50%;
+  left: 100px;
+  transform: translateY(-50%);
+  padding: 10px 20px;
+  font-size: 35px;
+}
+
+.home-image a {
+  position: absolute;
+  z-index: 2;
+  color: black;
+  background-color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  top: calc(50% + 60px);
+  left: 100px;
+  font-weight: bold;
+}
+
+.home-image a:hover {
+  color: white;
+  background-color: black;
+  box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+}
+
+/* SECTION HEADINGS */
+.heading {
+  background-color: black;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.heading h1 {
+  color: white;
+  font-size: 50px;
+}
+
+/* PRODUCT GRID */
+.maintab {
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  border: 2px solid black;
+  height: 400px;
+  width: 300px;
+  overflow: hidden;
+}
+
+.maintab tab:hover {
+  transform: scale(1.2);
+  transition: 2s;
+}
+
+.tab img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.price {
+  color: red;
+  padding: 10px;
+}
+
+.name {
+  padding: 0 10px;
+}
+
+/* FOOTER */
+footer {
+  background-color: black;
+  width: 100%;
+  padding: 40px 20px;
+  margin-top: 100px;
+  text-align: center;
+}
+
+footer h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.icons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+
+.icons a {
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.icons a:hover {
+  background-color: white;
+  color: black;
+}
+
+footer h5 {
+  color: white;
+  margin-top: 20px;
+}
+
+
+#arrow {
+  float: right;
+}
+
+#arrow a {
+  background-color: rgb(162, 162, 227);
+}
+
+html {
+  scroll-behavior: smooth;
+}
